@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gemini Midterm Client</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>AI Local Client</h1>
+
+    <form id="ask-form">
+      <label for="prompt">Enter your prompt:</label>
+      <textarea id="prompt" rows="4" placeholder="Ask anything..."></textarea>
+      <button type="submit">Ask Mr Ai</button>
+    </form>
+
+    <section id="status" aria-live="polite"></section>
+
+    <section class="card">
+      <h2>Response</h2>
+      <pre id="responseText">Waiting for prompt</pre>
+    </section>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
